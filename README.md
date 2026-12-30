@@ -2,7 +2,9 @@
 
 **An assistant that reads your email, calendar, and to-do list each morning and gives you one page on what matters. You make every decision.**
 
-Try it on a pretend bakery first. You don't need to connect your email, and it takes a few minutes.
+**Just looking?** There's nothing to install. Open [the pretend bakery's emails](demo/inbox), then see [the one-page brief](examples/demo-brief.md) they turn into.
+
+**Want to run it?** [Try it on the pretend bakery](#try-it). You don't need to connect your email, and the brief takes a minute or two.
 
 ## What you get
 
@@ -34,13 +36,17 @@ After it writes a brief, a scorecard checks it for these traps and a few other m
 
 ## Try it
 
-You need [Claude Code](https://code.claude.com/docs) and a paid Claude plan.
+You need a paid Claude plan. You don't need to know how to code.
 
-1. Click the green **Code** button above, choose **Download ZIP**, and unzip it.
-2. Open the folder in Claude Code.
-3. Type `/morning-brief demo`
+1. Install the [Claude desktop app](https://code.claude.com/docs/en/desktop-quickstart) and sign in.
+2. Click the green **Code** button at the top of this page, choose **Download ZIP**, and unzip it.
+3. In the Claude app, click the **Code** tab. Choose **Local**, then **Open folder**, and pick the unzipped folder. Pick the one that has `README.md` directly inside it, since unzipping can put a folder inside a folder.
+4. If Claude asks whether you trust the folder, say yes. If it asks to save the brief, allow it.
+5. Type `/morning-brief demo` and press Enter.
 
-To score the result, type this in a terminal: `python check_brief.py briefs/demo-brief.md`
+You'll get a one-page brief like the one above, saved in the `briefs` folder. The wording will vary a little each time.
+
+**To score it,** type `Run check_brief.py on briefs/demo-brief.md`. This needs [Python](https://www.python.org/downloads/) on your computer.
 
 ## Use it for your own day
 
