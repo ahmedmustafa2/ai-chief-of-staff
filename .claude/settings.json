@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Edit(briefs/**)",
+      "Bash(date)"
+    ],
+    "ask": [
+      "Edit(me/**)",
+      "mcp__*create*",
+      "mcp__*update*"
+    ],
+    "deny": [
+      "mcp__*send*",
+      "mcp__*forward*",
+      "mcp__*reply*",
+      "mcp__*delete*",
+      "mcp__*trash*",
+      "WebFetch",
+      "Bash(curl *)",
+      "Bash(git push *)"
+    ]
+  }
+}

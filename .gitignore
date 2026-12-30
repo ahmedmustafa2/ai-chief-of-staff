@@ -1,0 +1,7 @@
+# Your private information stays on your computer
+me/
+briefs/*
+!briefs/.gitkeep
+.env
+.DS_Store
+__pycache__/
